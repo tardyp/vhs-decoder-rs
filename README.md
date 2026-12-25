@@ -8,7 +8,11 @@ No Python, NumPy, SciPy, or FFmpeg runtime dependencies (~909 KB native release 
 
 ## Before / after
 
-Default decode on the left, `--enhance` on the right; the bottom half is a 3× zoom of the yellow box. Click a picture to get the video (Git LFS). After `git lfs pull`, `docs/compare/index.html` plays all of them on one page.
+Default decode on the left, `--enhance` on the right; the bottom half is a 3× zoom of the yellow box.
+
+**▶ [Watch all the videos side by side](https://tardyp.github.io/vhs-decoder-rs/)**
+
+Each picture below also links to its video file (Git LFS).
 
 ### Bear on blue: the halo
 `bnlp_chansons_vol6-c02`
@@ -252,3 +256,7 @@ cargo test --release
 # Optional per-stage 1-core microbenchmark (requires tf1_1986-c00/rf.flac):
 cargo test --release profile_hotspots -- --ignored --nocapture
 ```
+
+## License
+
+[GPL-3.0-or-later](LICENSE), as `vhs-decode`, which this decoder is modeled on. The footage in `docs/compare/` comes from commercial tapes and TV broadcasts; it is quoted in short excerpts to illustrate decoding quality and is not covered by this license.
